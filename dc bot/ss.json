@@ -1,0 +1,26 @@
+{
+  "name": "mineflayer-discord-bot",
+  "version": "1.0.0",
+  "description": "Control your mineflayer bot using discord",
+  "main": "src/index.js",
+  "dependencies": {
+    "@discordjs/rest": "^0.5.0",
+    "colors": "^1.4.0",
+    "discord-api-types": "^0.37.35",
+    "discord.js": "^13.8.0",
+    "express": "^4.18.2",
+    "minecraft-data": "^3.28.0",
+    "mineflayer": "^4.3.0",
+    "mineflayer-armor-manager": "^1.4.2",
+    "mineflayer-auto-auth": "^2.0.0",
+    "mineflayer-auto-eat": "^2.3.3",
+    "mineflayer-collectblock": "^1.4.1",
+    "mineflayer-pathfinder": "^2.1.1",
+    "mineflayer-pvp": "^1.2.1",
+    "request": "^2.88.2"
+  },
+  "author": "OBNinjaa",
+  "license": "ISC"
+}
+
+

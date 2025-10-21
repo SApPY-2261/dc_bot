@@ -1,0 +1,16 @@
+{
+  "host": "new_herobrine_s-ieRs.aternos.me",
+  "version": "1.21.8",
+  "port": "41344",
+  "auth": "offline",
+  "username": "KGF_3",
+  "password": "",
+  "messagehook": "",
+  "eventshook": "",
+  "token": "",
+  "prefix": ".",
+  "ownername": ["SApPY_2261", "KiingJ"],
+  "successColor": 8846452,
+  "errorColor": 16544884,
+  "infoColor": 16553076
+}
